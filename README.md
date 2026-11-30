@@ -9,9 +9,10 @@ CS undergrad at FAST-NUCES. I like C++, data structures and algorithms, and buil
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **Projects**
-- [MAYDAY-404](https://github.com/MuhammadUsman-79/MAYDAY-404): console air traffic control game in C++ (team project)
-- [Super-Mario-Engine](https://github.com/MuhammadAli-Javed/Super-Mario-Engine): 16-bit platformer in x86 Assembly
-- [Chess-Game](https://github.com/MuhammadUsman-79/Chess-Game): two-player chess in C++ with SFML (team project)
-- [candy-crush-console-game](https://github.com/MuhammadAli-Javed/candy-crush-console-game): console Candy Crush clone in C++
+- [MAYDAY-404](https://github.com): Console Air Traffic Control Game in C++
+- [Super-Mario-Engine](https://github.com): 16-Bit Retro Platformer Engine in x86 Assembly
+- [Chess-Game](https://github.com): Two-Player Chess in C++ with SFML
+- [Candy-Crush-Console-Game](https://github.com): Console Candy Crush Clone in C++
+
 
 [LinkedIn](www.linkedin.com/in/muhammadalijaved123)
